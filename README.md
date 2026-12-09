@@ -35,8 +35,8 @@ linear, nonlinear, interaction, Ridge and Lasso regression with logistic-regress
 
 ## Run it
 ```bash
-git clone https://github.com/treviarehema/forest-fires-crisp-dm.git
-cd forest-fires-crisp-dm
+git clone https://github.com/treviarehema/Forest-Fires-Prevention.git
+cd Forest-Fires-Prevention
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 jupyter notebook forest_fires_crisp_dm.ipynb
