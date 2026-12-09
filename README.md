@@ -35,7 +35,7 @@ linear, nonlinear, interaction, Ridge and Lasso regression with logistic-regress
 
 ## Run it
 ```bash
-git clone https://github.com/<your-username>/forest-fires-crisp-dm.git
+git clone https://github.com/treviarehema/forest-fires-crisp-dm.git
 cd forest-fires-crisp-dm
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
